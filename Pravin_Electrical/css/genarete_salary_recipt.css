@@ -1,0 +1,19 @@
+table, th, td 
+{
+  border: 1px solid black;
+  border-collapse: collapse;
+  width: 500px;
+  height: 50px;
+  text-align: left;
+  background-color: white;
+}
+  
+.rep
+{
+    padding: 5px 20px;
+    margin-left: 940px;
+    margin-top: 15px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+}
